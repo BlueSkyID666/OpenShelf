@@ -144,3 +144,31 @@ Developers who want an open-source chat front end they can host and customize.
 ### Last Verified
 
 2026-12-07
+
+## Orkas
+
+- Official Website: https://orkas.ai/
+- Category: Chat Apps and Interfaces
+- Type: Desktop application
+- Pricing: Freemium (free core app, optional model and cloud costs)
+- License: MIT for the open-source desktop code. Optional hosted services are separate.
+- Platforms: Windows, macOS
+- Documentation: https://orkas.ai/docs/
+
+### Description
+
+Orkas is a local-first desktop workspace where you ask a coordinator to turn project files into research briefs, document drafts, or presentations. The workspace keeps project materials on your device by default. You can use a supported model provider you configure or choose Orkas-managed models.
+
+### Key Features
+
+- Project-based conversation and local file context
+- Specialist agents coordinated from a single chat workspace
+- Support for configured model providers and managed models
+
+### Best For
+
+People who want a desktop AI interface for drafting from the same project files over several sessions.
+
+### Last Verified
+
+2026-12-13
